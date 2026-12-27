@@ -22,7 +22,7 @@ class WhaleMonitor:
                 continue
             if not coin or size == 0:
                 continue
-            side = "LONG" if size > 0 else "SHORT"
+            side = "🟢LONG" if size > 0 else "🔴SHORT"
             lev_data = p.get("leverage") or {}
             lev = None
             if isinstance(lev_data, dict) and lev_data.get("value") is not None:
