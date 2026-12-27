@@ -9,8 +9,8 @@ from monitor import WhaleMonitor
 
 load_dotenv()
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"), format="%(asctime)s %(levelname)s %(message)s")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9085773777:AAH7W8r9liwWR8zXPXld8wtDheTTsU7K1Bk").strip()
+ADMIN_ID = int(os.getenv("ADMIN_ID", "1045035429"))
 POLL_SECONDS = int(os.getenv("POLL_SECONDS", "20"))
 if not BOT_TOKEN:
     raise RuntimeError("Укажите BOT_TOKEN в .env")
